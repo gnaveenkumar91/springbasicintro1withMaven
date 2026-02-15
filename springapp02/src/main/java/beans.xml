@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+		<bean id="p1" class="com.vcube.springapp02.Product">
+			<property name="pid" value="101"></property>
+			<property name="pname" value="Mobile"></property>
+			<property name="qty" value="2"></property>
+			<property name="price" value="100000.00"></property>
+		</bean>
+		<bean id="p2" class="com.vcube.springapp02.Product" scope="singleton">
+			<constructor-arg index="0" value="102"></constructor-arg>
+		     <constructor-arg index="1" value="2000000.00"></constructor-arg>
+		</bean>
+			<bean id="p3" class="com.vcube.springapp02.Product" scope="prototype">
+			<constructor-arg index="0" value="1" type="int"></constructor-arg>
+		     <constructor-arg index="1" value="naveen" type="String"></constructor-arg>
+		</bean>
+</beans>
